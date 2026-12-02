@@ -1,0 +1,45 @@
+{
+ "id": "triangle",
+ "label": "Cardboard triangle",
+ "shape": "polygon",
+ "scale": 0.5,
+ "width": 2576,
+ "height": 1932,
+ "stored": [
+  [
+   1285.606559489571,
+   1424.2678592096595
+  ],
+  [
+   1376.3531887190097,
+   1667.0089221112921
+  ],
+  [
+   1167.9468124075702,
+   1662.0133626416364
+  ]
+ ],
+ "truth": {
+  "edges_mm": [
+   180,
+   215,
+   215
+  ],
+  "edge_names": [
+   "base",
+   "right side",
+   "left side"
+  ]
+ },
+ "tape_Z_mm": 1500,
+ "tape_Z_approx": false,
+ "f_px": 1794.6025533363681,
+ "baseline_mm": 143.734780900432,
+ "edge_order": [
+  1,
+  0,
+  2
+ ],
+ "left": "IMG_0508.jpg",
+ "right": "IMG_0509.jpg"
+}

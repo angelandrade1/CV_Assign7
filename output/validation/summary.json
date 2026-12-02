@@ -1,0 +1,2246 @@
+{
+ "generated": "validate.py",
+ "camera": {
+  "phone": "iPhone 17 Pro",
+  "lens": "main 1x camera",
+  "mode": "Photo, 4:3",
+  "size": [
+   2576,
+   1932
+  ]
+ },
+ "calibration": {
+  "chosen": "k5",
+  "rule": "lowest cross-validated reprojection error (no tape data used)",
+  "n_module2": 25,
+  "n_pair_views": 12,
+  "coverage": {
+   "module2_max": 0.8616722866811019,
+   "module2_p95": 0.6765494121351271,
+   "pairs_min": 0.4311605987600671,
+   "pairs_max": 0.7879889360171725
+  },
+  "models": {
+   "k5": {
+    "label": "5 terms: k1, k2, p1, p2, k3 (as in Module 2)",
+    "fit_rms_px": 0.7656691297991448,
+    "cv_rms_px": 0.8476425965930205,
+    "fx": 1800.5648464115425,
+    "fy": 1794.6025533363681,
+    "cx": 1272.128752923197,
+    "cy": 967.887117925303,
+    "dist": [
+     0.16851096419960943,
+     -0.5819835952110435,
+     -0.001244613465926011,
+     -0.001440613918642063,
+     0.5612833861683804
+    ]
+   },
+   "k4": {
+    "label": "4 terms: k1, k2, p1, p2",
+    "fit_rms_px": 0.9771200040313277,
+    "cv_rms_px": 1.0454392919703532,
+    "fx": 1823.395916162801,
+    "fy": 1815.5230788681076,
+    "cx": 1259.3107519659072,
+    "cy": 960.3641566737052,
+    "dist": [
+     0.04066434146943103,
+     -0.09488750669768783,
+     -0.0028886744736534914,
+     -0.003804094567740677,
+     0.0
+    ]
+   },
+   "k2": {
+    "label": "2 terms: k1, k2",
+    "fit_rms_px": 0.9891997892516712,
+    "cv_rms_px": 1.0439522092688225,
+    "fx": 1825.2986497721386,
+    "fy": 1817.1959289312956,
+    "cx": 1280.545961811196,
+    "cy": 975.5241920835376,
+    "dist": [
+     0.03567762108875143,
+     -0.08313758738957644,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "k1": {
+    "label": "1 term: k1",
+    "fit_rms_px": 1.1078982519410927,
+    "cv_rms_px": 1.1513049683914756,
+    "fx": 1830.4540663895507,
+    "fy": 1820.8343983876853,
+    "cx": 1279.4552599653837,
+    "cy": 975.9644121582352,
+    "dist": [
+     -0.01621331272603013,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   "module2": {
+    "label": "Module 2 calibration as delivered (25 photos, 5 terms)",
+    "fit_rms_px": 0.980676049624673,
+    "cv_rms_px": 0.4118675542014713,
+    "fx": 1797.2571147485808,
+    "fy": 1792.0753432749852,
+    "cx": 1264.083727937833,
+    "cy": 966.8019363114661,
+    "dist": [
+     0.17552480341847568,
+     -0.6195192883245477,
+     -0.0017901318648320536,
+     -0.002466288937049001,
+     0.6170682637414362
+    ]
+   },
+   "none": {
+    "label": "No distortion (Module 2 K, distortion set to zero); sensitivity check only",
+    "fit_rms_px": null,
+    "cv_rms_px": 0.33725288348378796,
+    "fx": 1797.2571147485808,
+    "fy": 1792.0753432749852,
+    "cx": 1264.083727937833,
+    "cy": 966.8019363114661,
+    "dist": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "pairs": [
+  {
+   "id": "clarinet",
+   "label": "Clarinet case",
+   "shape": "rectangle",
+   "left": "IMG_0500.jpg",
+   "right": "IMG_0501.jpg",
+   "note": "Soft padded case lying on its side; rounded corners. Same case as Module 2 (recorded there as 200 x 350 standing up).",
+   "truth": {
+    "width_mm": 350,
+    "height_mm": 200
+   },
+   "tape_Z_mm": 1300,
+   "tape_Z_approx": false,
+   "Z_mm": 1315.3048499425815,
+   "Z_error_pct": 1.1772961494293492,
+   "estimate": {
+    "width_mm": 359.33103477452266,
+    "height_mm": 192.35328263846333,
+    "top_mm": 360.509746840722,
+    "bottom_mm": 358.15232270832337,
+    "left_mm": 191.17512531532572,
+    "right_mm": 193.53143996160097
+   },
+   "errors_pct": {
+    "width": 2.666009935577904,
+    "height": -3.8233586807683366
+   },
+   "module2": {
+    "width_mm": 352.7994575571414,
+    "height_mm": 196.2228561597961,
+    "top_mm": 350.62844032359885,
+    "bottom_mm": 354.970474790684,
+    "left_mm": 195.81206414385298,
+    "right_mm": 196.63364817573924
+   },
+   "module2_errors_pct": {
+    "width": 0.7998450163261168,
+    "height": -1.8885719201019526
+   },
+   "baseline_mm": 138.10142026666702,
+   "rotation_deg": 1.1454974553471933,
+   "board_depth_mm": 1088.963184834871,
+   "stereo_rms_px": 0.29999672377099856,
+   "board_tape_mm": 1100,
+   "f_rect_px": 1794.6025533363681,
+   "disparity_median_px": 186.83725592324265,
+   "overlay": "clarinet_overlay.jpg",
+   "edge_fit_rms_px": [
+    0.4551261073936029,
+    0.6383132044873953,
+    0.5371344489543297,
+    0.43384366469800173,
+    0.4420388058802845,
+    0.4261271522453083,
+    0.46480984840638967,
+    0.35857046318021096
+   ],
+   "row_mismatch_px": [
+    -1.6863117197033262,
+    -2.116542628175921,
+    -3.145760433421856,
+    -1.0668903292821597
+   ],
+   "Z_corners_mm": [
+    1344.6404749625476,
+    1332.7071906218484,
+    1310.2854114617926,
+    1320.3242884233705
+   ]
+  },
+  {
+   "id": "alto",
+   "label": "Alto saxophone case",
+   "shape": "rectangle",
+   "left": "IMG_0502.jpg",
+   "right": "IMG_0503.jpg",
+   "note": "Standing upright. Same case as Module 2 (260 x 610).",
+   "truth": {
+    "width_mm": 260,
+    "height_mm": 610
+   },
+   "tape_Z_mm": 2000,
+   "tape_Z_approx": false,
+   "Z_mm": 2188.347992892791,
+   "Z_error_pct": 9.417399644639545,
+   "estimate": {
+    "width_mm": 292.06405655084194,
+    "height_mm": 678.9841447063444,
+    "top_mm": 292.910807282222,
+    "bottom_mm": 291.2173058194619,
+    "left_mm": 665.5526171618023,
+    "right_mm": 692.4156722508865
+   },
+   "errors_pct": {
+    "width": 12.332329442631517,
+    "height": 11.308876181367937
+   },
+   "module2": {
+    "width_mm": 255.0343225687186,
+    "height_mm": 619.8058810726159,
+    "top_mm": 254.87483072847655,
+    "bottom_mm": 255.19381440896066,
+    "left_mm": 618.11771159679,
+    "right_mm": 621.4940505484418
+   },
+   "module2_errors_pct": {
+    "width": -1.9098759351082277,
+    "height": 1.607521487314078
+   },
+   "baseline_mm": 140.96028093351296,
+   "rotation_deg": 0.35564522744146604,
+   "board_depth_mm": 1087.6085392274572,
+   "stereo_rms_px": 0.33669406260116286,
+   "board_tape_mm": 1100,
+   "f_rect_px": 1794.6025533363681,
+   "disparity_median_px": 114.88844408734747,
+   "overlay": "alto_overlay.jpg",
+   "edge_fit_rms_px": [
+    0.5035468810121002,
+    0.5125170467339457,
+    0.32287560548243993,
+    0.48442724760600814,
+    0.5577014266414679,
+    0.9245988495940749,
+    0.36285338945928136,
+    0.8443836727873526
+   ],
+   "row_mismatch_px": [
+    -3.6081880586452826,
+    -5.4613052519113126,
+    -5.318712294845909,
+    -4.095968890583663
+   ],
+   "Z_corners_mm": [
+    2179.8707375099416,
+    2249.572360624641,
+    2224.286942014687,
+    2152.409043770894
+   ]
+  },
+  {
+   "id": "tenor",
+   "label": "Tenor saxophone case",
+   "shape": "rectangle",
+   "left": "IMG_0504.jpg",
+   "right": "IMG_0505.jpg",
+   "note": "Standing, leaning back against the end door: its bottom is 3.00 m away and the door 3.33 m. The face is therefore tilted, which the single-depth Module 2 method cannot represent. Same case as Module 2 (320 x 850).",
+   "truth": {
+    "width_mm": 320,
+    "height_mm": 850
+   },
+   "tape_Z_mm": 3000,
+   "tape_Z_approx": false,
+   "Z_mm": 3744.0581847211215,
+   "Z_error_pct": 24.80193949070405,
+   "estimate": {
+    "width_mm": 406.8162972964344,
+    "height_mm": 1068.8790074335498,
+    "top_mm": 404.19726415523775,
+    "bottom_mm": 409.43533043763114,
+    "left_mm": 1067.660314595273,
+    "right_mm": 1070.0977002718266
+   },
+   "errors_pct": {
+    "width": 27.130092905135758,
+    "height": 25.750471462770562
+   },
+   "module2": {
+    "width_mm": 324.43582137154476,
+    "height_mm": 853.6139974705516,
+    "top_mm": 320.63699400082254,
+    "bottom_mm": 328.2346487422669,
+    "left_mm": 852.8870289757323,
+    "right_mm": 854.3409659653709
+   },
+   "module2_errors_pct": {
+    "width": 1.386194178607738,
+    "height": 0.4251761730060667
+   },
+   "baseline_mm": 139.53392505868678,
+   "rotation_deg": 0.9113442653485645,
+   "board_depth_mm": 1085.3189934416168,
+   "stereo_rms_px": 0.3489573048257957,
+   "board_tape_mm": 1100,
+   "f_rect_px": 1794.6025533363681,
+   "disparity_median_px": 66.5694733690425,
+   "overlay": "tenor_overlay.jpg",
+   "edge_fit_rms_px": [
+    0.1398574253195022,
+    0.44463512663175425,
+    0.4883827211487457,
+    1.3703136108447658,
+    0.33521170138114414,
+    0.5158967696939712,
+    0.422151796976069,
+    1.0920279467846479
+   ],
+   "row_mismatch_px": [
+    -2.68723626716519,
+    -6.355100832486983,
+    -4.904656316943374,
+    -4.564595494624882
+   ],
+   "Z_corners_mm": [
+    3774.470083151891,
+    3787.338186754137,
+    3748.8235684211154,
+    3739.292801021127
+   ]
+  },
+  {
+   "id": "cylinder",
+   "label": "Coffee can (round end)",
+   "shape": "circle",
+   "left": "IMG_0506.jpg",
+   "right": "IMG_0507.jpg",
+   "note": "Lying on its side, the round black lid facing the camera. Diameter measured twice at right angles (160 mm both).",
+   "truth": {
+    "diameter_mm": 160
+   },
+   "tape_Z_mm": 1500,
+   "tape_Z_approx": false,
+   "Z_mm": 1551.5195091516275,
+   "Z_error_pct": 3.4346339434418343,
+   "estimate": {
+    "diameter_mm": 166.83294063366222
+   },
+   "errors_pct": {
+    "diameter": 4.2705878960388866
+   },
+   "module2": {
+    "diameter_mm": 163.28186466808475
+   },
+   "module2_errors_pct": {
+    "diameter": 2.051165417552969
+   },
+   "baseline_mm": 140.87476426986328,
+   "rotation_deg": 0.6100051867359306,
+   "board_depth_mm": 1081.222381235878,
+   "stereo_rms_px": 0.4107970440194716,
+   "board_tape_mm": 1100,
+   "f_rect_px": 1794.6025533363681,
+   "disparity_median_px": 163.24788300605633,
+   "overlay": "cylinder_overlay.jpg",
+   "circle_fit": {
+    "centre": [
+     32.03379762351832,
+     511.9396644453097,
+     1546.356901583183
+    ],
+    "normal": [
+     0.07286610680992041,
+     -0.04715805997715239,
+     -0.9962262031574739
+    ],
+    "radius_mm": 83.41647031683111,
+    "diameter_mm": 166.83294063366222,
+    "rms_in_plane_mm": 0.7128525839511597,
+    "rms_off_plane_mm": 2.631887037029337
+   },
+   "n_rim_points": 160,
+   "image_ellipse_major_mm": 170.44876048147404
+  },
+  {
+   "id": "triangle",
+   "label": "Cardboard triangle",
+   "shape": "polygon",
+   "left": "IMG_0508.jpg",
+   "right": "IMG_0509.jpg",
+   "note": "Cut from a box, outlined in black marker, standing upright. Isosceles: base 18 cm, sides 21.5 cm.",
+   "truth": {
+    "edges_mm": [
+     180,
+     215,
+     215
+    ],
+    "edge_names": [
+     "base",
+     "right side",
+     "left side"
+    ]
+   },
+   "tape_Z_mm": 1500,
+   "tape_Z_approx": false,
+   "Z_mm": 1521.315500883806,
+   "Z_error_pct": 1.4210333922537302,
+   "estimate": {
+    "edges_mm": [
+     182.85078728344945,
+     220.4167254429521,
+     223.20738739104655
+    ],
+    "edge_names": [
+     "base",
+     "right side",
+     "left side"
+    ]
+   },
+   "errors_pct": {
+    "edges": [
+     1.5837707130274719,
+     2.5194071827684184,
+     3.8173894842076987
+    ]
+   },
+   "module2": {
+    "edges_mm": [
+     180.30402223920376,
+     221.1336991079146,
+     224.09455067211317
+    ]
+   },
+   "module2_errors_pct": {
+    "edges": [
+     0.16890124400208922,
+     2.852883306006788,
+     4.230023568424731
+    ]
+   },
+   "baseline_mm": 143.73478090043199,
+   "rotation_deg": 0.4160779801028547,
+   "board_depth_mm": 1078.4453301482608,
+   "stereo_rms_px": 0.41923932532760727,
+   "board_tape_mm": 1100,
+   "f_rect_px": 1794.6025533363681,
+   "disparity_median_px": 169.32704490910191,
+   "overlay": "triangle_overlay.jpg",
+   "edge_fit_rms_px": [
+    0.26233898139539413,
+    0.4799882117343269,
+    0.19286050083970147,
+    0.2437059049845234,
+    0.4844760858768331,
+    0.2149773190535071
+   ],
+   "row_mismatch_px": [
+    -0.0054486767489834165,
+    -0.9473841680085116,
+    0.25182946417498897
+   ],
+   "Z_corners_mm": [
+    1542.3216727564866,
+    1523.364474621462,
+    1519.2665271461499
+   ]
+  }
+ ],
+ "overall": {
+  "n_measurements": 10,
+  "excluded": [],
+  "stereo_mape": 9.520229388429447,
+  "stereo_median": 4.046973288403612,
+  "stereo_worst": 27.130092905135758,
+  "module2_mape": 1.7320158246450759,
+  "module2_median": 1.7480467037080154,
+  "module2_worst": 4.230023568424731,
+  "near_mape": 3.1134206487314526,
+  "Z_errors": [
+   {
+    "id": "clarinet",
+    "tape_Z_mm": 1300,
+    "Z_error_pct": 1.1772961494293492
+   },
+   {
+    "id": "cylinder",
+    "tape_Z_mm": 1500,
+    "Z_error_pct": 3.4346339434418343
+   },
+   {
+    "id": "triangle",
+    "tape_Z_mm": 1500,
+    "Z_error_pct": 1.4210333922537302
+   },
+   {
+    "id": "alto",
+    "tape_Z_mm": 2000,
+    "Z_error_pct": 9.417399644639545
+   },
+   {
+    "id": "tenor",
+    "tape_Z_mm": 3000,
+    "Z_error_pct": 24.80193949070405
+   }
+  ]
+ },
+ "baseline": {
+  "tape_mm": 150,
+  "note": "the floor tape marks were 15 cm apart; the phone's position on the gimbal varied a little",
+  "calibrated_mm": [
+   138.10142026666702,
+   140.96028093351296,
+   139.53392505868678,
+   140.87476426986328,
+   143.73478090043199
+  ],
+  "ids": [
+   "clarinet",
+   "alto",
+   "tenor",
+   "cylinder",
+   "triangle"
+  ]
+ },
+ "disparity_check": {
+  "clarinet": {
+   "d_measured_px": 188.42564249706717,
+   "d_from_tape_px": 190.64397033072265,
+   "offset_px": -2.2183278336554793,
+   "yaw_equivalent_deg": -0.07082393937786569,
+   "approx": false
+  },
+  "alto": {
+   "d_measured_px": 115.59755619484201,
+   "d_from_tape_px": 126.48384004114706,
+   "offset_px": -10.886283846305048,
+   "yaw_equivalent_deg": -0.34756337430542733,
+   "approx": false
+  },
+  "tenor": {
+   "d_measured_px": 66.88142273248795,
+   "d_from_tape_px": 83.4693127291216,
+   "offset_px": -16.58788999663365,
+   "yaw_equivalent_deg": -0.5295969773738786,
+   "approx": false
+  },
+  "cylinder": {
+   "d_measured_px": 162.94620220250707,
+   "d_from_tape_px": 168.54280777290373,
+   "offset_px": -5.596605570396662,
+   "yaw_equivalent_deg": -0.178681278585606,
+   "approx": false
+  },
+  "triangle": {
+   "d_measured_px": 169.55510192153102,
+   "d_from_tape_px": 171.96453653810582,
+   "offset_px": -2.4094346165747993,
+   "yaw_equivalent_deg": -0.0769253527951392,
+   "approx": false
+  }
+ },
+ "monte_carlo": {
+  "clarinet": {
+   "size_label": "width",
+   "size_mm": 359.3080992101336,
+   "Z_mm": 1310.972104864506,
+   "baseline_mm": 138.10142026666702,
+   "size_sd_pct": 0.57531466038301,
+   "Z_sd_pct": 0.6280745619425293,
+   "baseline_sd_mm": 2.3791623724150535,
+   "sigma_px": 0.3,
+   "runs": 300
+  },
+  "alto": {
+   "size_label": "width",
+   "size_mm": 292.1215462473773,
+   "Z_mm": 2186.762877404839,
+   "baseline_mm": 140.96028093351296,
+   "size_sd_pct": 1.7221435630001705,
+   "Z_sd_pct": 1.8837011357074502,
+   "baseline_sd_mm": 2.4442808894136396,
+   "sigma_px": 0.3,
+   "runs": 300
+  },
+  "tenor": {
+   "size_label": "width",
+   "size_mm": 406.95090098428045,
+   "Z_mm": 3742.825351846999,
+   "baseline_mm": 139.53392505868678,
+   "size_sd_pct": 3.852836785380636,
+   "Z_sd_pct": 4.122575557775813,
+   "baseline_sd_mm": 2.4264876840923106,
+   "sigma_px": 0.3,
+   "runs": 300
+  },
+  "cylinder": {
+   "size_label": "diameter",
+   "size_mm": 166.83294060055186,
+   "Z_mm": 1542.7711481277408,
+   "baseline_mm": 140.87476426986328,
+   "size_sd_pct": 0.806022131287438,
+   "Z_sd_pct": 0.7704501725161782,
+   "baseline_sd_mm": 2.425227733841155,
+   "sigma_px": 0.3,
+   "runs": 300
+  },
+  "triangle": {
+   "size_label": "base",
+   "size_mm": 182.87467047615402,
+   "Z_mm": 1520.837273275488,
+   "baseline_mm": 143.73478090043199,
+   "size_sd_pct": 0.812728650961115,
+   "Z_sd_pct": 0.8432002052849905,
+   "baseline_sd_mm": 2.2609592568351555,
+   "sigma_px": 0.3,
+   "runs": 300
+  }
+ },
+ "sensitivity": {
+  "k5": {
+   "label": "5 terms: k1, k2, p1, p2, k3 (as in Module 2)",
+   "cv_rms_px": 0.8476425965930205,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1315.3048499425815,
+     "Z_error_pct": 1.1772961494293492,
+     "errors_pct": {
+      "width": 2.666009935577904,
+      "height": -3.8233586807683366
+     }
+    },
+    "alto": {
+     "Z_mm": 2188.347992892791,
+     "Z_error_pct": 9.417399644639545,
+     "errors_pct": {
+      "width": 12.332329442631517,
+      "height": 11.308876181367937
+     }
+    },
+    "tenor": {
+     "Z_mm": 3744.0581847211215,
+     "Z_error_pct": 24.80193949070405,
+     "errors_pct": {
+      "width": 27.130092905135758,
+      "height": 25.750471462770562
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1551.5195091516275,
+     "Z_error_pct": 3.4346339434418343,
+     "errors_pct": {
+      "diameter": 4.2705878960388866
+     }
+    },
+    "triangle": {
+     "Z_mm": 1521.315500883806,
+     "Z_error_pct": 1.4210333922537302,
+     "errors_pct": {
+      "edges": [
+       1.5837707130274719,
+       2.5194071827684184,
+       3.8173894842076987
+      ]
+     }
+    }
+   }
+  },
+  "k4": {
+   "label": "4 terms: k1, k2, p1, p2",
+   "cv_rms_px": 1.0454392919703532,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1327.927001124025,
+     "Z_error_pct": 2.148230855694237,
+     "errors_pct": {
+      "width": 3.504040991119479,
+      "height": -2.2400692270084335
+     }
+    },
+    "alto": {
+     "Z_mm": 2350.4990889410774,
+     "Z_error_pct": 17.52495444705387,
+     "errors_pct": {
+      "width": 33.71848055333019,
+      "height": 20.493261983386656
+     }
+    },
+    "tenor": {
+     "Z_mm": 1174.4456449374584,
+     "Z_error_pct": -60.851811835418054,
+     "errors_pct": {
+      "width": -60.52695231698793,
+      "height": -61.01886520579355
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1667.5677978589652,
+     "Z_error_pct": 11.17118652393101,
+     "errors_pct": {
+      "diameter": 20.029026577039737
+     }
+    },
+    "triangle": {
+     "Z_mm": 1600.31038092586,
+     "Z_error_pct": 6.687358728390669,
+     "errors_pct": {
+      "edges": [
+       6.736803037958639,
+       7.07297423480434,
+       10.087963762751839
+      ]
+     }
+    }
+   }
+  },
+  "k2": {
+   "label": "2 terms: k1, k2",
+   "cv_rms_px": 1.0439522092688225,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1315.1107345793425,
+     "Z_error_pct": 1.162364198410964,
+     "errors_pct": {
+      "width": 2.234388730919623,
+      "height": -3.477277443872822
+     }
+    },
+    "alto": {
+     "Z_mm": 2234.5039534908747,
+     "Z_error_pct": 11.725197674543733,
+     "errors_pct": {
+      "width": 13.321483954093809,
+      "height": 13.037371330304596
+     }
+    },
+    "tenor": {
+     "Z_mm": 3970.079386801429,
+     "Z_error_pct": 32.33597956004763,
+     "errors_pct": {
+      "width": 33.920794510641485,
+      "height": 31.46134885885203
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1614.6776053051672,
+     "Z_error_pct": 7.645173687011144,
+     "errors_pct": {
+      "diameter": 6.723406380590672
+     }
+    },
+    "triangle": {
+     "Z_mm": 1570.067955817386,
+     "Z_error_pct": 4.671197054492405,
+     "errors_pct": {
+      "edges": [
+       4.099405074522654,
+       5.251760189770864,
+       7.463711044270209
+      ]
+     }
+    }
+   }
+  },
+  "k1": {
+   "label": "1 term: k1",
+   "cv_rms_px": 1.1513049683914756,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1285.4032520030974,
+     "Z_error_pct": -1.1228267689925115,
+     "errors_pct": {
+      "width": 0.7370813552308196,
+      "height": -4.09702159265008
+     }
+    },
+    "alto": {
+     "Z_mm": 2096.448684281565,
+     "Z_error_pct": 4.822434214078248,
+     "errors_pct": {
+      "width": 7.132523802473411,
+      "height": 6.347280556739048
+     }
+    },
+    "tenor": {
+     "Z_mm": 3350.7806905689185,
+     "Z_error_pct": 11.692689685630617,
+     "errors_pct": {
+      "width": 14.37431747325906,
+      "height": 11.502660399699487
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1525.5306097940677,
+     "Z_error_pct": 1.7020406529378458,
+     "errors_pct": {
+      "diameter": 2.5348415820842973
+     }
+    },
+    "triangle": {
+     "Z_mm": 1503.407170430089,
+     "Z_error_pct": 0.2271446953392721,
+     "errors_pct": {
+      "edges": [
+       0.33039844986984374,
+       2.474248668880805,
+       3.118197911489188
+      ]
+     }
+    }
+   }
+  },
+  "module2": {
+   "label": "Module 2 calibration as delivered (25 photos, 5 terms)",
+   "cv_rms_px": 0.4118675542014713,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1306.7331554779544,
+     "Z_error_pct": 0.5179350367657207,
+     "errors_pct": {
+      "width": 2.349093369003185,
+      "height": -4.199519046616729
+     }
+    },
+    "alto": {
+     "Z_mm": 2134.6617891976875,
+     "Z_error_pct": 6.733089459884377,
+     "errors_pct": {
+      "width": 10.105382101926157,
+      "height": 8.787951552357537
+     }
+    },
+    "tenor": {
+     "Z_mm": 3530.747198443175,
+     "Z_error_pct": 17.691573281439165,
+     "errors_pct": {
+      "width": 20.674164056799285,
+      "height": 18.947748422740325
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1519.8193831642707,
+     "Z_error_pct": 1.3212922109513783,
+     "errors_pct": {
+      "diameter": 2.5759640333502354
+     }
+    },
+    "triangle": {
+     "Z_mm": 1495.3176731111464,
+     "Z_error_pct": -0.312155125923573,
+     "errors_pct": {
+      "edges": [
+       0.31082726464968385,
+       1.528474466199983,
+       2.6897411354788567
+      ]
+     }
+    }
+   }
+  },
+  "none": {
+   "label": "No distortion (Module 2 K, distortion set to zero); sensitivity check only",
+   "cv_rms_px": 0.33725288348378796,
+   "pairs": {
+    "clarinet": {
+     "Z_mm": 1258.1466786460103,
+     "Z_error_pct": -3.2194862579992085,
+     "errors_pct": {
+      "width": 0.5019222100207311,
+      "height": -5.7968550868268665
+     }
+    },
+    "alto": {
+     "Z_mm": 2022.0229115281763,
+     "Z_error_pct": 1.101145576408817,
+     "errors_pct": {
+      "width": 4.469753076968153,
+      "height": 3.978909026778362
+     }
+    },
+    "tenor": {
+     "Z_mm": 3090.4277926422515,
+     "Z_error_pct": 3.0142597547417154,
+     "errors_pct": {
+      "width": 7.687498018746837,
+      "height": 4.281290479867494
+     }
+    },
+    "cylinder": {
+     "Z_mm": 1481.0827464149922,
+     "Z_error_pct": -1.2611502390005171,
+     "errors_pct": {
+      "diameter": 1.4337944551354376
+     }
+    },
+    "triangle": {
+     "Z_mm": 1466.8770758467472,
+     "Z_error_pct": -2.2081949435501884,
+     "errors_pct": {
+      "edges": [
+       -0.6407704799019124,
+       0.824755097586852,
+       1.853234041631259
+      ]
+     }
+    }
+   }
+  }
+ },
+ "error_model": {
+  "fB_px_mm": 252394.75923322252,
+  "formula": "dZ/Z = Z * dd / (f B)",
+  "pct_per_px": [
+   {
+    "Z_m": 1,
+    "pct": 0.39620474016101154
+   },
+   {
+    "Z_m": 1.5,
+    "pct": 0.5943071102415174
+   },
+   {
+    "Z_m": 2,
+    "pct": 0.7924094803220231
+   },
+   {
+    "Z_m": 3,
+    "pct": 1.1886142204830348
+   },
+   {
+    "Z_m": 4,
+    "pct": 1.5848189606440461
+   }
+  ]
+ },
+ "room": {
+  "video": "IMG_0515.MOV",
+  "sfm": {
+   "rms_px": 2.6702055135821197,
+   "n_keyframes": 475,
+   "n_keyframes_total": 475,
+   "n_points": 16253,
+   "n_obs": 174278,
+   "segments": [
+    {
+     "range": [
+      0,
+      60
+     ],
+     "rms_px": 1.579768920338737,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 3250,
+     "n_obs": 43997
+    },
+    {
+     "range": [
+      25,
+      85
+     ],
+     "rms_px": 1.9066832812035104,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2382,
+     "n_obs": 33025
+    },
+    {
+     "range": [
+      50,
+      110
+     ],
+     "rms_px": 1.5942880143317282,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 1703,
+     "n_obs": 20647
+    },
+    {
+     "range": [
+      75,
+      135
+     ],
+     "rms_px": 2.2302393280126593,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 6,
+     "n_points": 1190,
+     "n_obs": 20824
+    },
+    {
+     "range": [
+      100,
+      160
+     ],
+     "rms_px": 1.6323293580158396,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 1634,
+     "n_obs": 27604
+    },
+    {
+     "range": [
+      125,
+      185
+     ],
+     "rms_px": 1.8765029428616828,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2528,
+     "n_obs": 43585
+    },
+    {
+     "range": [
+      150,
+      210
+     ],
+     "rms_px": 1.8118198760490147,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2283,
+     "n_obs": 44493
+    },
+    {
+     "range": [
+      175,
+      235
+     ],
+     "rms_px": 1.8307957249167148,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2069,
+     "n_obs": 39212
+    },
+    {
+     "range": [
+      200,
+      260
+     ],
+     "rms_px": 1.7790992385449167,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 3400,
+     "n_obs": 41495
+    },
+    {
+     "range": [
+      225,
+      285
+     ],
+     "rms_px": 2.0943193651523497,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 3593,
+     "n_obs": 37760
+    },
+    {
+     "range": [
+      250,
+      310
+     ],
+     "rms_px": 2.3282911606884515,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 3676,
+     "n_obs": 39947
+    },
+    {
+     "range": [
+      275,
+      335
+     ],
+     "rms_px": 2.1823349092657596,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 3704,
+     "n_obs": 38770
+    },
+    {
+     "range": [
+      300,
+      360
+     ],
+     "rms_px": 2.0335700544669755,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2755,
+     "n_obs": 38252
+    },
+    {
+     "range": [
+      325,
+      385
+     ],
+     "rms_px": 1.9496807537932173,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2766,
+     "n_obs": 26527
+    },
+    {
+     "range": [
+      350,
+      410
+     ],
+     "rms_px": 2.0233114839198687,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 2377,
+     "n_obs": 30587
+    },
+    {
+     "range": [
+      375,
+      435
+     ],
+     "rms_px": 2.309569737306413,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 0,
+     "n_points": 1359,
+     "n_obs": 22382
+    },
+    {
+     "range": [
+      400,
+      460
+     ],
+     "rms_px": 1.398688594848357,
+     "n_keyframes": 60,
+     "n_keyframes_total": 60,
+     "n_rotation_fallback": 33,
+     "n_points": 666,
+     "n_obs": 10324
+    },
+    {
+     "range": [
+      425,
+      475
+     ],
+     "rms_px": 1.8292197611201622,
+     "n_keyframes": 50,
+     "n_keyframes_total": 50,
+     "n_rotation_fallback": 0,
+     "n_points": 1600,
+     "n_obs": 18195
+    }
+   ],
+   "joins": [
+    {
+     "range": [
+      25,
+      85
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 1.7410239036597348,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.5746419051512255,
+     "centre_misfit_rel": 0.14525181173612992
+    },
+    {
+     "range": [
+      50,
+      110
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 2.10406293960526,
+     "n_cameras": 35,
+     "rot_spread_deg": 2.744105359729591,
+     "centre_misfit_rel": 0.29825579809327524
+    },
+    {
+     "range": [
+      75,
+      135
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 4.6767430191014885,
+     "n_cameras": 35,
+     "rot_spread_deg": 1.2366417849040907,
+     "centre_misfit_rel": 0.4238718116026432
+    },
+    {
+     "range": [
+      100,
+      160
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 16.78195782916254,
+     "n_cameras": 35,
+     "rot_spread_deg": 3.8401657991747364,
+     "centre_misfit_rel": 1.4215411929783401
+    },
+    {
+     "range": [
+      125,
+      185
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 30.23937412477295,
+     "n_cameras": 35,
+     "rot_spread_deg": 2.172345066271491,
+     "centre_misfit_rel": 0.36305677130548974
+    },
+    {
+     "range": [
+      150,
+      210
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 19.399310231926343,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.5146613621920337,
+     "centre_misfit_rel": 0.014113779217956852
+    },
+    {
+     "range": [
+      175,
+      235
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 7.753678555793453,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.16000082322394946,
+     "centre_misfit_rel": 0.031880743195443165
+    },
+    {
+     "range": [
+      200,
+      260
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 7.505553146229173,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.6988580662439805,
+     "centre_misfit_rel": 0.19119680676234438
+    },
+    {
+     "range": [
+      225,
+      285
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 10.469166191596814,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.35179009210220824,
+     "centre_misfit_rel": 0.06784835476955717
+    },
+    {
+     "range": [
+      250,
+      310
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 9.163352273895406,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.32899534763876886,
+     "centre_misfit_rel": 0.04877983679470863
+    },
+    {
+     "range": [
+      275,
+      335
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 10.369445921422667,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.6217342876782603,
+     "centre_misfit_rel": 0.019526576100117328
+    },
+    {
+     "range": [
+      300,
+      360
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 10.510211845393417,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.14212578659779176,
+     "centre_misfit_rel": 0.010285904825740006
+    },
+    {
+     "range": [
+      325,
+      385
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 16.79829366287388,
+     "n_cameras": 35,
+     "rot_spread_deg": 0.1168440085415297,
+     "centre_misfit_rel": 0.07237089160122785
+    },
+    {
+     "range": [
+      350,
+      410
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 5.301756412821959,
+     "n_cameras": 35,
+     "rot_spread_deg": 1.331143823170569,
+     "centre_misfit_rel": 1.5106905622767652
+    },
+    {
+     "range": [
+      375,
+      435
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 3.0096867505925236,
+     "n_cameras": 35,
+     "rot_spread_deg": 2.6756148576914685,
+     "centre_misfit_rel": 1.6618263722846316
+    },
+    {
+     "range": [
+      400,
+      460
+     ],
+     "joined": false,
+     "reason": "rejected"
+    },
+    {
+     "range": [
+      425,
+      475
+     ],
+     "joined": true,
+     "how": "shared cameras",
+     "scale": 16.104381076356272,
+     "n_cameras": 10,
+     "rot_spread_deg": 0.5401478741411292,
+     "centre_misfit_rel": 0.69716814241329
+    }
+   ],
+   "method": "overlapping segments joined by similarity, then global bundle adjustment"
+  },
+  "scale": {
+   "m_per_unit": 0.012532349531255831,
+   "n_board_keyframes": 46,
+   "n_pairs": 677,
+   "spread_pct": 11.93565593039404,
+   "pairs": [
+    [
+     1,
+     218,
+     1.6819125627275209
+    ],
+    [
+     1,
+     221,
+     1.7428514197497857
+    ],
+    [
+     1,
+     224,
+     1.7322163018508219
+    ],
+    [
+     1,
+     227,
+     1.7371794489138048
+    ],
+    [
+     1,
+     230,
+     1.7386494836394197
+    ],
+    [
+     1,
+     233,
+     1.7056478417129128
+    ],
+    [
+     1,
+     236,
+     1.741496679033892
+    ],
+    [
+     1,
+     239,
+     1.695114763979992
+    ],
+    [
+     1,
+     242,
+     1.6099387701902086
+    ],
+    [
+     1,
+     245,
+     1.5810969455798958
+    ],
+    [
+     1,
+     248,
+     1.588321833452435
+    ],
+    [
+     1,
+     251,
+     1.5983750290296106
+    ],
+    [
+     1,
+     254,
+     1.7352149568186492
+    ],
+    [
+     1,
+     257,
+     1.7309197007214983
+    ],
+    [
+     1,
+     260,
+     1.7227848238768522
+    ],
+    [
+     1,
+     263,
+     1.7614250546730854
+    ],
+    [
+     1,
+     266,
+     1.7234464814699104
+    ],
+    [
+     1,
+     269,
+     1.7240105206451504
+    ],
+    [
+     1,
+     272,
+     1.760233852973959
+    ],
+    [
+     1,
+     275,
+     1.7748363037654877
+    ]
+   ]
+  },
+  "room": {
+   "height_m": 0.8906761510789851,
+   "height_from": "lowest and highest strong height peaks of the well-measured points",
+   "floor_offset": -0.8266328388954621,
+   "ceiling_offset": 0.06404331218352298,
+   "height_percentile_1_99_m": 1.8643844695517369,
+   "length_m": 3.540588314901597,
+   "width_m": 2.3609655672036327,
+   "up": [
+    0.000531707581102341,
+    -0.9988966942221293,
+    0.04695861538791452
+   ],
+   "axes": [
+    [
+     -0.9612615600577434,
+     0.01243300411544511,
+     0.27535728347733696
+    ],
+    [
+     -0.27563731685387116,
+     -0.04528592144107491,
+     -0.9601943839019427
+    ]
+   ],
+   "wall_angle_deg": 74.0,
+   "directions": {
+    "dir_a": {
+     "offsets": [
+      -2.8080476133323584,
+      0.7325407015692383
+     ],
+     "size_m": 3.540588314901597,
+     "support": [
+      43.2,
+      31.800000000000004
+     ]
+    },
+    "dir_b": {
+     "offsets": [
+      -0.3364092801311509,
+      2.024556287072482
+     ],
+     "size_m": 2.3609655672036327,
+     "support": [
+      310.6,
+      37.2
+     ]
+    }
+   },
+   "n_points": 5667,
+   "n_points_all": 16253
+  },
+  "openings": {
+   "closed_door": {
+    "width_m": 0.7890119514717924,
+    "width_range_m": [
+     0.7769712580159667,
+     0.8010526449276182
+    ],
+    "keyframe": 276,
+    "frame": 1962,
+    "clicked": [
+     [
+      983,
+      252
+     ],
+     [
+      1250,
+      199
+     ]
+    ],
+    "runs": [
+     {
+      "corners_m": [
+       [
+        1.7544410710625589,
+        0.5840689389727586,
+        0.0
+       ],
+       [
+        0.9778703734497758,
+        0.5591232501245954,
+        0.0
+       ]
+      ],
+      "camera_to_wall_m": 2.1538122885509163,
+      "ray_wall_angle_deg": 42.20269987762851,
+      "width_m": 0.7769712580159667,
+      "stretch": [
+       225,
+       285
+      ],
+      "rms_px": 2.102111667814694,
+      "board_rms_px": 0.4409281749990146
+     },
+     {
+      "corners_m": [
+       [
+        1.7931410939707941,
+        0.5929075534052161,
+        0.0
+       ],
+       [
+        0.9926346749134973,
+        0.5633303156437861,
+        0.0
+       ]
+      ],
+      "camera_to_wall_m": 2.1289134850460636,
+      "ray_wall_angle_deg": 41.134718637207754,
+      "width_m": 0.8010526449276182,
+      "stretch": [
+       250,
+       310
+      ],
+      "rms_px": 2.3136216693979876,
+      "board_rms_px": 0.4302888292917851
+     }
+    ]
+   }
+  },
+  "tape": {
+   "_note": "tape measurements in inches as measured; mm = inches x 25.4",
+   "length_in": [
+    158.5,
+    159.5
+   ],
+   "length_mm": [
+    4025.8999999999996,
+    4051.2999999999997
+   ],
+   "width_in": [
+    148,
+    148
+   ],
+   "width_mm": [
+    3759.2,
+    3759.2
+   ],
+   "height_in": [
+    81,
+    82
+   ],
+   "height_mm": [
+    2057.4,
+    2082.7999999999997
+   ],
+   "height_note": "varied around the room between 81 and 82 in (drop ceiling)",
+   "window": {
+    "width_in": 32,
+    "height_in": 36.25,
+    "sill_height_in": 45.5,
+    "width_mm": 812.8,
+    "height_mm": 920.75,
+    "sill_height_mm": 1155.7,
+    "note": "stated as length 32 in, height 36.25 in"
+   },
+   "doors": {
+    "open_doorway": {
+     "width_in": 30,
+     "height_in": 75.75,
+     "width_mm": 762.0,
+     "height_mm": 1924.05,
+     "note": "door frame, inside"
+    },
+    "closed_door": {
+     "width_in": 30,
+     "height_in": 79,
+     "width_mm": 762.0,
+     "height_mm": 2006.6,
+     "note": "door frame, inside measurements"
+    }
+   }
+  },
+  "board_blocks": [
+   {
+    "keyframes": [
+     1,
+     50
+    ],
+    "n": 22,
+    "scale_m_per_unit": 0.03155550647513347,
+    "board_moved_m": 0.32764971349573435,
+    "centre_misfit_mm": 11.999454144011741
+   },
+   {
+    "keyframes": [
+     218,
+     275
+    ],
+    "n": 20,
+    "scale_m_per_unit": 0.01374811233644046,
+    "board_moved_m": 1.7885303654279436,
+    "centre_misfit_mm": 114.24155683100874
+   },
+   {
+    "keyframes": [
+     464,
+     473
+    ],
+    "n": 4,
+    "scale_m_per_unit": 0.007457957056880311,
+    "board_moved_m": 0.14646803869257094,
+    "centre_misfit_mm": 12.891650234020307
+   }
+  ],
+  "scale_drift_ratio": 4.231119358085074,
+  "not_measured": {
+   "window": "The window is on the cinder-block wall, which has no board. Along the walk the reconstruction's scale changes about 4x between board sightings, so no reliable metric scale reaches that wall; the stretch that holds both the window and the board (keyframes 175-235) gave a reversed scale fit.",
+   "open_doorway": "The doorway is on the wall next to the board's wall. The wall planes fitted around it ran almost along the viewing rays (8-12 degrees), so the ray-plane intersections were not reliable; the bottom of the frame is out of view."
+  },
+  "comparison": [
+   {
+    "what": "room length",
+    "estimate_m": 3.540588314901597,
+    "tape_m": 4.0386,
+    "error_pct": -12.331295129460777
+   },
+   {
+    "what": "room width",
+    "estimate_m": 2.3609655672036327,
+    "tape_m": 3.7592,
+    "error_pct": -37.19499980837325
+   },
+   {
+    "what": "ceiling height",
+    "estimate_m": 0.8906761510789851,
+    "tape_m": 2.0701,
+    "error_pct": -56.974245153423254
+   },
+   {
+    "what": "closed door width",
+    "estimate_m": 0.7890119514717924,
+    "tape_m": 0.762,
+    "error_pct": 3.5448755212325933
+   }
+  ],
+  "drift": {
+   "board_gap_m": 0.45156668176522524,
+   "n_start": 33,
+   "n_end": 13,
+   "spread_start_m": 0.26956905172534035,
+   "spread_end_m": 0.39750944153192236,
+   "path_length_m": 10.427907685637011,
+   "pct_of_path": 4.330367082048447
+  }
+ },
+ "tests": {
+  "passed": 10,
+  "total": 10,
+  "results": [
+   {
+    "name": "1 depth from disparity",
+    "passed": true,
+    "detail": "max error 0.0e+00 mm, disparities [168.0, 84.0] px"
+   },
+   {
+    "name": "2 stereo calibration from one board view",
+    "passed": true,
+    "detail": "rotation error 0.0e+00 deg, translation error 2.1e-04 mm, baseline 140.303 mm (true 140.303)"
+   },
+   {
+    "name": "3a rectangle (turned 25 deg) via stereo",
+    "passed": true,
+    "detail": "edges [260.0, 610.0, 260.0, 610.0] mm (true [260, 610, 260, 610]), row mismatch 4.6e-10 px"
+   },
+   {
+    "name": "3b triangle (turned 25 deg) via stereo",
+    "passed": true,
+    "detail": "edges [219.317, 180.0, 219.317] mm (true [219.317, 180.0, 219.317]), row mismatch 5.5e-10 px"
+   },
+   {
+    "name": "3c circle (turned 25 deg) via 3-D rim",
+    "passed": true,
+    "detail": "diameter 160.000 mm (true 160); the image ellipse alone would say 160.7 mm; row mismatch max 2.5e-10 px"
+   },
+   {
+    "name": "4a corner refinement (rough outline off by up to 6 px)",
+    "passed": true,
+    "detail": "max corner error 0.299 px"
+   },
+   {
+    "name": "4b ellipse refinement (rough ellipse off by 6 px)",
+    "passed": true,
+    "detail": "center (300.03, 249.83), semi-axes 110.05, 95.09 (true 110, 95); max error 0.093 px"
+   },
+   {
+    "name": "5 disparity by NCC along the row",
+    "passed": true,
+    "detail": "found 123.397 px (true 123.37), peak 0.988"
+   },
+   {
+    "name": "6 error model: constant disparity offset and rotation",
+    "passed": true,
+    "detail": "dZ formula exact; 0.3 deg turn shifts the right image by [9.42, 9.42, 9.42] px (f tan a = 9.42), which at 3 m and B = 140 mm is a depth error of 13%"
+   },
+   {
+    "name": "7 circle fitted in 3-D",
+    "passed": true,
+    "detail": "radius 79.904 mm (true 80), normal off by 0.06 deg, rms 0.46 mm"
+   }
+  ]
+ },
+ "room_test": {
+  "passed": true,
+  "errors_pct": {
+   "length_m": -0.056305159747442664,
+   "width_m": -0.03706453587781766,
+   "height_m": -0.05434865800538843,
+   "manhattan_length_m": -0.06270163831969439,
+   "manhattan_width_m": -0.05802855183636118,
+   "manhattan_height_m": -0.46090427643744686,
+   "door_width": -0.053262789270782894,
+   "door_height": -0.04684003958472859,
+   "window_width": -0.0249048454297555,
+   "window_height": -0.02666016060011156
+  },
+  "room": {
+   "height_m": 2.59858693489186,
+   "height_from": "floor and ceiling planes",
+   "floor_offset": -1.2823918930024434,
+   "ceiling_offset": 1.3161950418894164,
+   "length_m": 4.197635183290608,
+   "width_m": 3.4987027412442764,
+   "up": [
+    -0.0006150720342256084,
+    -0.9987365043544604,
+    -0.05024954284593562
+   ],
+   "axes": [
+    [
+     -0.9748831138483899,
+     -0.01059252893878788,
+     0.22246508189814457
+    ],
+    [
+     -0.22271626797263808,
+     0.04912426284957106,
+     -0.9736448381108104
+    ]
+   ],
+   "walls": [
+    {
+     "normal": [
+      -0.9748832067640563,
+      -0.010767770695539997,
+      0.22245626150701805
+     ],
+     "count": 1017
+    },
+    {
+     "normal": [
+      0.2230587148246938,
+      -0.048633910266493996,
+      0.9735910602059507
+     ],
+     "count": 820
+    },
+    {
+     "normal": [
+      0.22288163025090652,
+      -0.04899774707179727,
+      0.9736133727915751
+     ],
+     "count": 813
+    },
+    {
+     "normal": [
+      0.9747846272597542,
+      0.010631283631446248,
+      -0.22289438365829073
+     ],
+     "count": 719
+    }
+   ],
+   "n_planes": 6,
+   "n_horizontal": 2,
+   "directions": {
+    "dir_a": {
+     "n_walls": 2,
+     "offsets": [
+      2.0336393959220844,
+      -1.4650633453221922
+     ],
+     "size_m": 3.4987027412442764
+    },
+    "dir_b": {
+     "n_walls": 2,
+     "offsets": [
+      0.8579725342981224,
+      -3.3396626489924848
+     ],
+     "size_m": 4.197635183290608
+    }
+   }
+  },
+  "manhattan": {
+   "height_m": 2.5880164888126265,
+   "height_from": "lowest and highest strong height peaks of the well-measured points",
+   "floor_offset": -1.2759398430201785,
+   "ceiling_offset": 1.312076645792448,
+   "height_percentile_1_99_m": 2.611873594399179,
+   "length_m": 4.197366531190573,
+   "width_m": 3.4979690006857274,
+   "up": [
+    -0.00522630613128313,
+    -0.9987956837547959,
+    -0.048783889113231824
+   ],
+   "axes": [
+    [
+     -0.974356757588036,
+     -0.005887844266290676,
+     0.2249316390204486
+    ],
+    [
+     -0.22494798213531855,
+     0.04870847362303498,
+     -0.9731525522396591
+    ]
+   ],
+   "wall_angle_deg": 77.0,
+   "directions": {
+    "dir_a": {
+     "offsets": [
+      -1.4617465233886595,
+      2.0362224772970676
+     ],
+     "size_m": 3.4979690006857274,
+     "support": [
+      152.20000000000002,
+      188.8
+     ]
+    },
+    "dir_b": {
+     "offsets": [
+      -3.3389046365101924,
+      0.8584618946803808
+     ],
+     "size_m": 4.197366531190573,
+     "support": [
+      169.60000000000002,
+      169.2
+     ]
+    }
+   },
+   "n_points": 3498
+  },
+  "openings": {
+   "door": {
+    "width_m": 0.899520634896563,
+    "height_m": 2.02904914719643,
+    "truth": {
+     "w": 0.9,
+     "h": 2.03
+    }
+   },
+   "window": {
+    "width_m": 1.199701141854843,
+    "height_m": 0.9997333983939989,
+    "truth": {
+     "w": 1.2,
+     "h": 1.0
+    }
+   }
+  },
+  "sfm": {
+   "rms_px": 0.6801269070917331,
+   "n_keyframes": 110,
+   "n_keyframes_total": 128,
+   "n_rotation_fallback": 0,
+   "n_points": 3731,
+   "n_obs": 80096
+  },
+  "scale": {
+   "n_board_keyframes": 22,
+   "n_pairs": 180,
+   "spread_pct": 9.126189399468242,
+   "pairs": [
+    [
+     54,
+     57,
+     0.25500983858730025
+    ],
+    [
+     54,
+     58,
+     0.282018006340067
+    ],
+    [
+     54,
+     59,
+     1.0167589570413205
+    ],
+    [
+     54,
+     60,
+     1.027361903725394
+    ],
+    [
+     54,
+     61,
+     0.9003374910089472
+    ],
+    [
+     54,
+     62,
+     0.5845374004128575
+    ],
+    [
+     54,
+     63,
+     0.5494631336277691
+    ],
+    [
+     54,
+     64,
+     0.7792268121445931
+    ],
+    [
+     54,
+     65,
+     0.7712871103351322
+    ],
+    [
+     54,
+     66,
+     0.9413317959464178
+    ],
+    [
+     54,
+     67,
+     0.8528891775067873
+    ],
+    [
+     54,
+     68,
+     1.0345609588964695
+    ],
+    [
+     54,
+     69,
+     1.0623575068542288
+    ],
+    [
+     54,
+     70,
+     1.1111356485308064
+    ],
+    [
+     54,
+     71,
+     1.1866129444455942
+    ],
+    [
+     54,
+     72,
+     1.269799273987752
+    ],
+    [
+     54,
+     73,
+     1.3514156837275624
+    ],
+    [
+     54,
+     74,
+     1.3723506185824144
+    ],
+    [
+     54,
+     75,
+     1.4459425449432073
+    ],
+    [
+     55,
+     59,
+     0.9752489307043869
+    ]
+   ]
+  },
+  "truth": {
+   "room": {
+    "length_m": 4.2,
+    "width_m": 3.5,
+    "height_m": 2.6
+   },
+   "door": {
+    "w": 0.9,
+    "h": 2.03
+   },
+   "window": {
+    "w": 1.2,
+    "h": 1.0
+   }
+  }
+ },
+ "references": {
+  "_about": "Every source used in Module 7. 'url' opens the work (an open copy or the publisher's page); 'doi' is the permanent identifier where one exists. 'used_for' says where it is used. The web page and the report both read this file.",
+  "refs": [
+   {
+    "key": "nayar_uncal",
+    "cite": "S. K. Nayar, \"Uncalibrated Stereo,\" Monograph FPCV-4-2, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+    "url": "https://cave.cs.columbia.edu/Statics/monographs/Uncalibrated%20Stereo%20FPCV-4-2.pdf",
+    "doi": null,
+    "used_for": "Problem 2: the procedure and its notation (x_l = R x_r + t, E = [t]x R, F = K_l^-T E K_r^-1, 8-point estimate of F with ||f|| = 1, E = K_l^T F K_r, least-squares triangulation, scale ambiguity); depth from disparity (review); correspondence by template matching along the epipolar line."
+   },
+   {
+    "key": "nayar_calib",
+    "cite": "S. K. Nayar, \"Camera Calibration,\" Monograph FPCV-4-1, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+    "url": "https://cave.cs.columbia.edu/Statics/monographs/Camera%20Calibration%20FPCV-4-1.pdf",
+    "doi": null,
+    "used_for": "Intrinsic and extrinsic parameters, the projection model, simple (calibrated) stereo."
+   },
+   {
+    "key": "nayar_sfm",
+    "cite": "S. K. Nayar, \"Structure from Motion,\" Monograph FPCV-4-4, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+    "url": "https://cave.cs.columbia.edu/Statics/monographs/Structure%20from%20Motion%20FPCV-4-4.pdf",
+    "doi": null,
+    "used_for": "Problem 3: recovering camera motion and scene structure from a moving camera."
+   },
+   {
+    "key": "fpcv_videos",
+    "cite": "S. K. Nayar, First Principles of Computer Vision (video lectures), YouTube playlists, Columbia University.",
+    "url": "https://www.youtube.com/@firstprinciplesofcomputerv3258/playlists",
+    "doi": null,
+    "used_for": "Course reference named in the assignment: the Camera Calibration, Uncalibrated Stereo and Structure from Motion lectures (Reconstruction II)."
+   },
+   {
+    "key": "zhang2000",
+    "cite": "Z. Zhang, \"A flexible new technique for camera calibration,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 22, no. 11, pp. 1330-1334, 2000.",
+    "url": "https://www.microsoft.com/en-us/research/?p=145334",
+    "doi": "10.1109/34.888718",
+    "used_for": "Intrinsics from views of a planar checkerboard (calibrate_stereo.py, cv2.calibrateCamera)."
+   },
+   {
+    "key": "longuet1981",
+    "cite": "H. C. Longuet-Higgins, \"A computer algorithm for reconstructing a scene from two projections,\" Nature, vol. 293, pp. 133-135, 1981.",
+    "url": "https://doi.org/10.1038/293133a0",
+    "doi": "10.1038/293133a0",
+    "used_for": "The essential matrix and the eight-point algorithm (Problem 2)."
+   },
+   {
+    "key": "hz2004",
+    "cite": "R. Hartley and A. Zisserman, Multiple View Geometry in Computer Vision, 2nd ed. Cambridge University Press, 2004.",
+    "url": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A",
+    "doi": "10.1017/CBO9780511811685",
+    "used_for": "Decomposition of E into four (R, t) candidates and the in-front (cheirality) test (sec. 9.6); triangulation (ch. 12); rectification; bundle adjustment."
+   },
+   {
+    "key": "opencv_stereo",
+    "cite": "OpenCV 5.0 documentation, \"Stereo Correspondence\" and \"Camera Calibration and 3D Reconstruction\" (stereoCalibrate, stereoRectify, initUndistortRectifyMap, triangulatePoints, findFundamentalMat).",
+    "url": "https://docs.opencv.org/5.0/main_modules/stereo.html",
+    "doi": null,
+    "used_for": "The library calls used for calibration, rectification and checks (OpenCV 5.0.0)."
+   },
+   {
+    "key": "duda2018",
+    "cite": "A. Duda and U. Frese, \"Accurate detection and localization of checkerboard corners for calibration,\" Proc. 29th British Machine Vision Conference (BMVC), 2018.",
+    "url": "http://bmvc2018.org/contents/papers/0508.pdf",
+    "doi": null,
+    "used_for": "The sector-based checkerboard detector (cv2.findChessboardCornersSB)."
+   },
+   {
+    "key": "terzakis2020",
+    "cite": "G. Terzakis and M. Lourakis, \"A consistently fast and globally optimal solution to the perspective-n-point problem,\" Proc. European Conf. Computer Vision (ECCV), LNCS 12346, pp. 478-494, 2020.",
+    "url": "https://doi.org/10.1007/978-3-030-58452-8_28",
+    "doi": "10.1007/978-3-030-58452-8_28",
+    "used_for": "SQPnP: the board's pose in one photo (checks and the cross-validation of the lens model)."
+   },
+   {
+    "key": "fitzgibbon1999",
+    "cite": "A. Fitzgibbon, M. Pilu and R. B. Fisher, \"Direct least square fitting of ellipses,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 21, no. 5, pp. 476-480, 1999.",
+    "url": "https://doi.org/10.1109/34.765658",
+    "doi": "10.1109/34.765658",
+    "used_for": "Ellipse fitting to the rim edge points (cv2.fitEllipse) before the 3-D circle fit."
+   },
+   {
+    "key": "lowe2004",
+    "cite": "D. G. Lowe, \"Distinctive image features from scale-invariant keypoints,\" Int. J. Computer Vision, vol. 60, no. 2, pp. 91-110, 2004.",
+    "url": "https://doi.org/10.1023/B:VISI.0000029664.99615.94",
+    "doi": "10.1023/B:VISI.0000029664.99615.94",
+    "used_for": "SIFT matches for the independent extrinsics check and the room reconstruction."
+   },
+   {
+    "key": "fischler1981",
+    "cite": "M. A. Fischler and R. C. Bolles, \"Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography,\" Communications of the ACM, vol. 24, no. 6, pp. 381-395, 1981.",
+    "url": "https://doi.org/10.1145/358669.358692",
+    "doi": "10.1145/358669.358692",
+    "used_for": "RANSAC for F and E from many matches, and for plane fitting in the room."
+   },
+   {
+    "key": "nister2004",
+    "cite": "D. Nister, \"An efficient solution to the five-point relative pose problem,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 26, no. 6, pp. 756-770, 2004.",
+    "url": "https://doi.org/10.1109/TPAMI.2004.17",
+    "doi": "10.1109/TPAMI.2004.17",
+    "used_for": "Relative pose between video frames (cv2.findEssentialMat) in the room reconstruction."
+   },
+   {
+    "key": "triggs2000",
+    "cite": "B. Triggs, P. McLauchlan, R. Hartley and A. Fitzgibbon, \"Bundle adjustment - a modern synthesis,\" Vision Algorithms: Theory and Practice, LNCS 1883, pp. 298-372, 2000.",
+    "url": "https://doi.org/10.1007/3-540-44480-7_21",
+    "doi": "10.1007/3-540-44480-7_21",
+    "used_for": "Bundle adjustment of cameras and points in the room reconstruction."
+   }
+  ]
+ },
+ "scene_extrinsics": {
+  "clarinet": {
+   "matches": 1332,
+   "inliers": 838,
+   "baseline_mm": 146.8458592389822,
+   "Z_mm": 1307.5596469646239,
+   "Z_error_pct": 0.5815113049710607,
+   "errors_pct": {
+    "width": 2.301529232305266,
+    "height": -3.8314732290045894
+   },
+   "rotation_vs_board_deg": 0.7175369709941639
+  },
+  "alto": {
+   "matches": 1433,
+   "inliers": 833,
+   "baseline_mm": 138.99195293703934,
+   "Z_mm": 2140.4087944852,
+   "Z_error_pct": 7.020439724259986,
+   "errors_pct": {
+    "width": 10.969036059359016,
+    "height": 8.853303088107701
+   },
+   "rotation_vs_board_deg": 0.613048528871224
+  },
+  "tenor": {
+   "matches": 1403,
+   "inliers": 798,
+   "baseline_mm": 147.07532049316453,
+   "Z_mm": 3606.560065016115,
+   "Z_error_pct": 20.21866883387049,
+   "errors_pct": {
+    "width": 22.31437360224813,
+    "height": 20.857005403306506
+   },
+   "rotation_vs_board_deg": 0.4175864585486968
+  },
+  "cylinder": {
+   "matches": 1338,
+   "inliers": 842,
+   "baseline_mm": 141.7076558674932,
+   "Z_mm": 1535.8794658362845,
+   "Z_error_pct": 2.3919643890856213,
+   "errors_pct": {
+    "diameter": 3.884582210001475
+   },
+   "rotation_vs_board_deg": 0.18658362813388052
+  },
+  "triangle": {
+   "matches": 1489,
+   "inliers": 880,
+   "baseline_mm": 135.93830107417506,
+   "Z_mm": 1526.437880022946,
+   "Z_error_pct": 1.7625253348630743,
+   "errors_pct": {
+    "edges": [
+     1.9576484402828553,
+     3.744358350174548,
+     4.800135569645425
+    ]
+   },
+   "rotation_vs_board_deg": 0.3744997421237629
+  }
+ }
+}

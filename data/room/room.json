@@ -1,0 +1,118 @@
+{
+ "_about": "Copy to room.json once the video is recorded. 'video' is the file name in this folder (not committed: too large). 'tape' holds the tape measurements (mm), two per dimension where taken. 'openings': for the door and the window, one video frame number where all four corners are visible, and the corners in that frame (pixels, original video, order top-left, top-right, bottom-right, bottom-left). Run `python room/room_dims.py --keyframes` first: it saves every keyframe as output/room/keyframes/k###_f#####.jpg, where f##### is the frame number to use.",
+ "video": "IMG_0515.MOV",
+ "recorded": "iPhone 17 Pro, main 1x camera, 1080p HD 30 fps, SDR (HDR off); 116.0 s, 3480 frames",
+ "board_wall": "which wall the checkerboard is on",
+ "tape": {
+  "_note": "tape measurements in inches as measured; mm = inches x 25.4",
+  "length_in": [
+   158.5,
+   159.5
+  ],
+  "length_mm": [
+   4025.8999999999996,
+   4051.2999999999997
+  ],
+  "width_in": [
+   148,
+   148
+  ],
+  "width_mm": [
+   3759.2,
+   3759.2
+  ],
+  "height_in": [
+   81,
+   82
+  ],
+  "height_mm": [
+   2057.4,
+   2082.7999999999997
+  ],
+  "height_note": "varied around the room between 81 and 82 in (drop ceiling)",
+  "window": {
+   "width_in": 32,
+   "height_in": 36.25,
+   "sill_height_in": 45.5,
+   "width_mm": 812.8,
+   "height_mm": 920.75,
+   "sill_height_mm": 1155.7,
+   "note": "stated as length 32 in, height 36.25 in"
+  },
+  "doors": {
+   "open_doorway": {
+    "width_in": 30,
+    "height_in": 75.75,
+    "width_mm": 762.0,
+    "height_mm": 1924.05,
+    "note": "door frame, inside"
+   },
+   "closed_door": {
+    "width_in": 30,
+    "height_in": 79,
+    "width_mm": 762.0,
+    "height_mm": 2006.6,
+    "note": "door frame, inside measurements"
+   }
+  }
+ },
+ "openings": {
+  "_note": "Corners marked by eye on sharp frames, in original video pixels; order top-left, top-right, bottom-right, bottom-left. The doors' bottoms are below the frame in every keyframe, so only their top corners are marked (width only). Openings marked on_board_wall are measured on the board's wall plane in a stretch of the walk anchored to the board; the others carry the reason they are not measured.",
+  "window": {
+   "frame": 1262,
+   "corners": [
+    [
+     398,
+     150
+    ],
+    [
+     797,
+     150
+    ],
+    [
+     797,
+     634
+    ],
+    [
+     398,
+     634
+    ]
+   ],
+   "tape": "window",
+   "not_measured": "The window is on the cinder-block wall, which has no board. Along the walk the reconstruction's scale changes about 4x between board sightings, so no reliable metric scale reaches that wall; the stretch that holds both the window and the board (keyframes 175-235) gave a reversed scale fit."
+  },
+  "closed_door": {
+   "frame": 1962,
+   "corners": [
+    [
+     983,
+     252
+    ],
+    [
+     1250,
+     199
+    ]
+   ],
+   "tape": "closed_door",
+   "on_board_wall": true,
+   "note": "Top corners of the door opening (inside of the frame). The bottom is out of the frame. The right corner was first marked on the outer edge of the casing (1268, 190); zoomed in, the inside corner is at (1250, 199).",
+   "height_note": "The bottom of the door is out of the frame and the floor is not in view, so the height is not measured."
+  },
+  "open_doorway": {
+   "frame": 2390,
+   "corners": [
+    [
+     1035,
+     92
+    ],
+    [
+     1466,
+     88
+    ]
+   ],
+   "tape": "open_doorway",
+   "not_measured": "The doorway is on the wall next to the board's wall. The wall planes fitted around it ran almost along the viewing rays (8-12 degrees), so the ray-plane intersections were not reliable; the bottom of the frame is out of view."
+  }
+ },
+ "backup_video": "IMG_0514.MOV"
+}

@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# the room recordings are not in the repository (over GitHub's 100 MB file limit); see data/README.md
+data/room/*.MOV
+data/room/*.mov

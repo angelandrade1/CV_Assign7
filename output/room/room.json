@@ -1,0 +1,786 @@
+{
+ "video": "IMG_0515.MOV",
+ "sfm": {
+  "rms_px": 2.6702055135821197,
+  "n_keyframes": 475,
+  "n_keyframes_total": 475,
+  "n_points": 16253,
+  "n_obs": 174278,
+  "segments": [
+   {
+    "range": [
+     0,
+     60
+    ],
+    "rms_px": 1.579768920338737,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 3250,
+    "n_obs": 43997
+   },
+   {
+    "range": [
+     25,
+     85
+    ],
+    "rms_px": 1.9066832812035104,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2382,
+    "n_obs": 33025
+   },
+   {
+    "range": [
+     50,
+     110
+    ],
+    "rms_px": 1.5942880143317282,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 1703,
+    "n_obs": 20647
+   },
+   {
+    "range": [
+     75,
+     135
+    ],
+    "rms_px": 2.2302393280126593,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 6,
+    "n_points": 1190,
+    "n_obs": 20824
+   },
+   {
+    "range": [
+     100,
+     160
+    ],
+    "rms_px": 1.6323293580158396,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 1634,
+    "n_obs": 27604
+   },
+   {
+    "range": [
+     125,
+     185
+    ],
+    "rms_px": 1.8765029428616828,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2528,
+    "n_obs": 43585
+   },
+   {
+    "range": [
+     150,
+     210
+    ],
+    "rms_px": 1.8118198760490147,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2283,
+    "n_obs": 44493
+   },
+   {
+    "range": [
+     175,
+     235
+    ],
+    "rms_px": 1.8307957249167148,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2069,
+    "n_obs": 39212
+   },
+   {
+    "range": [
+     200,
+     260
+    ],
+    "rms_px": 1.7790992385449167,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 3400,
+    "n_obs": 41495
+   },
+   {
+    "range": [
+     225,
+     285
+    ],
+    "rms_px": 2.0943193651523497,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 3593,
+    "n_obs": 37760
+   },
+   {
+    "range": [
+     250,
+     310
+    ],
+    "rms_px": 2.3282911606884515,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 3676,
+    "n_obs": 39947
+   },
+   {
+    "range": [
+     275,
+     335
+    ],
+    "rms_px": 2.1823349092657596,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 3704,
+    "n_obs": 38770
+   },
+   {
+    "range": [
+     300,
+     360
+    ],
+    "rms_px": 2.0335700544669755,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2755,
+    "n_obs": 38252
+   },
+   {
+    "range": [
+     325,
+     385
+    ],
+    "rms_px": 1.9496807537932173,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2766,
+    "n_obs": 26527
+   },
+   {
+    "range": [
+     350,
+     410
+    ],
+    "rms_px": 2.0233114839198687,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 2377,
+    "n_obs": 30587
+   },
+   {
+    "range": [
+     375,
+     435
+    ],
+    "rms_px": 2.309569737306413,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 0,
+    "n_points": 1359,
+    "n_obs": 22382
+   },
+   {
+    "range": [
+     400,
+     460
+    ],
+    "rms_px": 1.398688594848357,
+    "n_keyframes": 60,
+    "n_keyframes_total": 60,
+    "n_rotation_fallback": 33,
+    "n_points": 666,
+    "n_obs": 10324
+   },
+   {
+    "range": [
+     425,
+     475
+    ],
+    "rms_px": 1.8292197611201622,
+    "n_keyframes": 50,
+    "n_keyframes_total": 50,
+    "n_rotation_fallback": 0,
+    "n_points": 1600,
+    "n_obs": 18195
+   }
+  ],
+  "joins": [
+   {
+    "range": [
+     25,
+     85
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 1.7410239036597348,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.5746419051512255,
+    "centre_misfit_rel": 0.14525181173612992
+   },
+   {
+    "range": [
+     50,
+     110
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 2.10406293960526,
+    "n_cameras": 35,
+    "rot_spread_deg": 2.744105359729591,
+    "centre_misfit_rel": 0.29825579809327524
+   },
+   {
+    "range": [
+     75,
+     135
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 4.6767430191014885,
+    "n_cameras": 35,
+    "rot_spread_deg": 1.2366417849040907,
+    "centre_misfit_rel": 0.4238718116026432
+   },
+   {
+    "range": [
+     100,
+     160
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 16.78195782916254,
+    "n_cameras": 35,
+    "rot_spread_deg": 3.8401657991747364,
+    "centre_misfit_rel": 1.4215411929783401
+   },
+   {
+    "range": [
+     125,
+     185
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 30.23937412477295,
+    "n_cameras": 35,
+    "rot_spread_deg": 2.172345066271491,
+    "centre_misfit_rel": 0.36305677130548974
+   },
+   {
+    "range": [
+     150,
+     210
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 19.399310231926343,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.5146613621920337,
+    "centre_misfit_rel": 0.014113779217956852
+   },
+   {
+    "range": [
+     175,
+     235
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 7.753678555793453,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.16000082322394946,
+    "centre_misfit_rel": 0.031880743195443165
+   },
+   {
+    "range": [
+     200,
+     260
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 7.505553146229173,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.6988580662439805,
+    "centre_misfit_rel": 0.19119680676234438
+   },
+   {
+    "range": [
+     225,
+     285
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 10.469166191596814,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.35179009210220824,
+    "centre_misfit_rel": 0.06784835476955717
+   },
+   {
+    "range": [
+     250,
+     310
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 9.163352273895406,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.32899534763876886,
+    "centre_misfit_rel": 0.04877983679470863
+   },
+   {
+    "range": [
+     275,
+     335
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 10.369445921422667,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.6217342876782603,
+    "centre_misfit_rel": 0.019526576100117328
+   },
+   {
+    "range": [
+     300,
+     360
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 10.510211845393417,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.14212578659779176,
+    "centre_misfit_rel": 0.010285904825740006
+   },
+   {
+    "range": [
+     325,
+     385
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 16.79829366287388,
+    "n_cameras": 35,
+    "rot_spread_deg": 0.1168440085415297,
+    "centre_misfit_rel": 0.07237089160122785
+   },
+   {
+    "range": [
+     350,
+     410
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 5.301756412821959,
+    "n_cameras": 35,
+    "rot_spread_deg": 1.331143823170569,
+    "centre_misfit_rel": 1.5106905622767652
+   },
+   {
+    "range": [
+     375,
+     435
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 3.0096867505925236,
+    "n_cameras": 35,
+    "rot_spread_deg": 2.6756148576914685,
+    "centre_misfit_rel": 1.6618263722846316
+   },
+   {
+    "range": [
+     400,
+     460
+    ],
+    "joined": false,
+    "reason": "rejected"
+   },
+   {
+    "range": [
+     425,
+     475
+    ],
+    "joined": true,
+    "how": "shared cameras",
+    "scale": 16.104381076356272,
+    "n_cameras": 10,
+    "rot_spread_deg": 0.5401478741411292,
+    "centre_misfit_rel": 0.69716814241329
+   }
+  ],
+  "method": "overlapping segments joined by similarity, then global bundle adjustment"
+ },
+ "scale": {
+  "m_per_unit": 0.012532349531255831,
+  "n_board_keyframes": 46,
+  "n_pairs": 677,
+  "spread_pct": 11.93565593039404,
+  "pairs": [
+   [
+    1,
+    218,
+    1.6819125627275209
+   ],
+   [
+    1,
+    221,
+    1.7428514197497857
+   ],
+   [
+    1,
+    224,
+    1.7322163018508219
+   ],
+   [
+    1,
+    227,
+    1.7371794489138048
+   ],
+   [
+    1,
+    230,
+    1.7386494836394197
+   ],
+   [
+    1,
+    233,
+    1.7056478417129128
+   ],
+   [
+    1,
+    236,
+    1.741496679033892
+   ],
+   [
+    1,
+    239,
+    1.695114763979992
+   ],
+   [
+    1,
+    242,
+    1.6099387701902086
+   ],
+   [
+    1,
+    245,
+    1.5810969455798958
+   ],
+   [
+    1,
+    248,
+    1.588321833452435
+   ],
+   [
+    1,
+    251,
+    1.5983750290296106
+   ],
+   [
+    1,
+    254,
+    1.7352149568186492
+   ],
+   [
+    1,
+    257,
+    1.7309197007214983
+   ],
+   [
+    1,
+    260,
+    1.7227848238768522
+   ],
+   [
+    1,
+    263,
+    1.7614250546730854
+   ],
+   [
+    1,
+    266,
+    1.7234464814699104
+   ],
+   [
+    1,
+    269,
+    1.7240105206451504
+   ],
+   [
+    1,
+    272,
+    1.760233852973959
+   ],
+   [
+    1,
+    275,
+    1.7748363037654877
+   ]
+  ]
+ },
+ "room": {
+  "height_m": 0.8906761510789851,
+  "height_from": "lowest and highest strong height peaks of the well-measured points",
+  "floor_offset": -0.8266328388954621,
+  "ceiling_offset": 0.06404331218352298,
+  "height_percentile_1_99_m": 1.8643844695517369,
+  "length_m": 3.540588314901597,
+  "width_m": 2.3609655672036327,
+  "up": [
+   0.000531707581102341,
+   -0.9988966942221293,
+   0.04695861538791452
+  ],
+  "axes": [
+   [
+    -0.9612615600577434,
+    0.01243300411544511,
+    0.27535728347733696
+   ],
+   [
+    -0.27563731685387116,
+    -0.04528592144107491,
+    -0.9601943839019427
+   ]
+  ],
+  "wall_angle_deg": 74.0,
+  "directions": {
+   "dir_a": {
+    "offsets": [
+     -2.8080476133323584,
+     0.7325407015692383
+    ],
+    "size_m": 3.540588314901597,
+    "support": [
+     43.2,
+     31.800000000000004
+    ]
+   },
+   "dir_b": {
+    "offsets": [
+     -0.3364092801311509,
+     2.024556287072482
+    ],
+    "size_m": 2.3609655672036327,
+    "support": [
+     310.6,
+     37.2
+    ]
+   }
+  },
+  "n_points": 5667,
+  "n_points_all": 16253
+ },
+ "openings": {
+  "closed_door": {
+   "width_m": 0.7890119514717924,
+   "width_range_m": [
+    0.7769712580159667,
+    0.8010526449276182
+   ],
+   "keyframe": 276,
+   "frame": 1962,
+   "clicked": [
+    [
+     983,
+     252
+    ],
+    [
+     1250,
+     199
+    ]
+   ],
+   "runs": [
+    {
+     "corners_m": [
+      [
+       1.7544410710625589,
+       0.5840689389727586,
+       0.0
+      ],
+      [
+       0.9778703734497758,
+       0.5591232501245954,
+       0.0
+      ]
+     ],
+     "camera_to_wall_m": 2.1538122885509163,
+     "ray_wall_angle_deg": 42.20269987762851,
+     "width_m": 0.7769712580159667,
+     "stretch": [
+      225,
+      285
+     ],
+     "rms_px": 2.102111667814694,
+     "board_rms_px": 0.4409281749990146
+    },
+    {
+     "corners_m": [
+      [
+       1.7931410939707941,
+       0.5929075534052161,
+       0.0
+      ],
+      [
+       0.9926346749134973,
+       0.5633303156437861,
+       0.0
+      ]
+     ],
+     "camera_to_wall_m": 2.1289134850460636,
+     "ray_wall_angle_deg": 41.134718637207754,
+     "width_m": 0.8010526449276182,
+     "stretch": [
+      250,
+      310
+     ],
+     "rms_px": 2.3136216693979876,
+     "board_rms_px": 0.4302888292917851
+    }
+   ]
+  }
+ },
+ "tape": {
+  "_note": "tape measurements in inches as measured; mm = inches x 25.4",
+  "length_in": [
+   158.5,
+   159.5
+  ],
+  "length_mm": [
+   4025.8999999999996,
+   4051.2999999999997
+  ],
+  "width_in": [
+   148,
+   148
+  ],
+  "width_mm": [
+   3759.2,
+   3759.2
+  ],
+  "height_in": [
+   81,
+   82
+  ],
+  "height_mm": [
+   2057.4,
+   2082.7999999999997
+  ],
+  "height_note": "varied around the room between 81 and 82 in (drop ceiling)",
+  "window": {
+   "width_in": 32,
+   "height_in": 36.25,
+   "sill_height_in": 45.5,
+   "width_mm": 812.8,
+   "height_mm": 920.75,
+   "sill_height_mm": 1155.7,
+   "note": "stated as length 32 in, height 36.25 in"
+  },
+  "doors": {
+   "open_doorway": {
+    "width_in": 30,
+    "height_in": 75.75,
+    "width_mm": 762.0,
+    "height_mm": 1924.05,
+    "note": "door frame, inside"
+   },
+   "closed_door": {
+    "width_in": 30,
+    "height_in": 79,
+    "width_mm": 762.0,
+    "height_mm": 2006.6,
+    "note": "door frame, inside measurements"
+   }
+  }
+ },
+ "board_blocks": [
+  {
+   "keyframes": [
+    1,
+    50
+   ],
+   "n": 22,
+   "scale_m_per_unit": 0.03155550647513347,
+   "board_moved_m": 0.32764971349573435,
+   "centre_misfit_mm": 11.999454144011741
+  },
+  {
+   "keyframes": [
+    218,
+    275
+   ],
+   "n": 20,
+   "scale_m_per_unit": 0.01374811233644046,
+   "board_moved_m": 1.7885303654279436,
+   "centre_misfit_mm": 114.24155683100874
+  },
+  {
+   "keyframes": [
+    464,
+    473
+   ],
+   "n": 4,
+   "scale_m_per_unit": 0.007457957056880311,
+   "board_moved_m": 0.14646803869257094,
+   "centre_misfit_mm": 12.891650234020307
+  }
+ ],
+ "scale_drift_ratio": 4.231119358085074,
+ "not_measured": {
+  "window": "The window is on the cinder-block wall, which has no board. Along the walk the reconstruction's scale changes about 4x between board sightings, so no reliable metric scale reaches that wall; the stretch that holds both the window and the board (keyframes 175-235) gave a reversed scale fit.",
+  "open_doorway": "The doorway is on the wall next to the board's wall. The wall planes fitted around it ran almost along the viewing rays (8-12 degrees), so the ray-plane intersections were not reliable; the bottom of the frame is out of view."
+ },
+ "comparison": [
+  {
+   "what": "room length",
+   "estimate_m": 3.540588314901597,
+   "tape_m": 4.0386,
+   "error_pct": -12.331295129460777
+  },
+  {
+   "what": "room width",
+   "estimate_m": 2.3609655672036327,
+   "tape_m": 3.7592,
+   "error_pct": -37.19499980837325
+  },
+  {
+   "what": "ceiling height",
+   "estimate_m": 0.8906761510789851,
+   "tape_m": 2.0701,
+   "error_pct": -56.974245153423254
+  },
+  {
+   "what": "closed door width",
+   "estimate_m": 0.7890119514717924,
+   "tape_m": 0.762,
+   "error_pct": 3.5448755212325933
+  }
+ ],
+ "drift": {
+  "board_gap_m": 0.45156668176522524,
+  "n_start": 33,
+  "n_end": 13,
+  "spread_start_m": 0.26956905172534035,
+  "spread_end_m": 0.39750944153192236,
+  "path_length_m": 10.427907685637011,
+  "pct_of_path": 4.330367082048447
+ }
+}

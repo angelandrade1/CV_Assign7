@@ -1,0 +1,56 @@
+{
+ "passed": 10,
+ "total": 10,
+ "results": [
+  {
+   "name": "1 depth from disparity",
+   "passed": true,
+   "detail": "max error 0.0e+00 mm, disparities [168.0, 84.0] px"
+  },
+  {
+   "name": "2 stereo calibration from one board view",
+   "passed": true,
+   "detail": "rotation error 0.0e+00 deg, translation error 2.1e-04 mm, baseline 140.303 mm (true 140.303)"
+  },
+  {
+   "name": "3a rectangle (turned 25 deg) via stereo",
+   "passed": true,
+   "detail": "edges [260.0, 610.0, 260.0, 610.0] mm (true [260, 610, 260, 610]), row mismatch 4.6e-10 px"
+  },
+  {
+   "name": "3b triangle (turned 25 deg) via stereo",
+   "passed": true,
+   "detail": "edges [219.317, 180.0, 219.317] mm (true [219.317, 180.0, 219.317]), row mismatch 5.5e-10 px"
+  },
+  {
+   "name": "3c circle (turned 25 deg) via 3-D rim",
+   "passed": true,
+   "detail": "diameter 160.000 mm (true 160); the image ellipse alone would say 160.7 mm; row mismatch max 2.5e-10 px"
+  },
+  {
+   "name": "4a corner refinement (rough outline off by up to 6 px)",
+   "passed": true,
+   "detail": "max corner error 0.299 px"
+  },
+  {
+   "name": "4b ellipse refinement (rough ellipse off by 6 px)",
+   "passed": true,
+   "detail": "center (300.03, 249.83), semi-axes 110.05, 95.09 (true 110, 95); max error 0.093 px"
+  },
+  {
+   "name": "5 disparity by NCC along the row",
+   "passed": true,
+   "detail": "found 123.397 px (true 123.37), peak 0.988"
+  },
+  {
+   "name": "6 error model: constant disparity offset and rotation",
+   "passed": true,
+   "detail": "dZ formula exact; 0.3 deg turn shifts the right image by [9.42, 9.42, 9.42] px (f tan a = 9.42), which at 3 m and B = 140 mm is a depth error of 13%"
+  },
+  {
+   "name": "7 circle fitted in 3-D",
+   "passed": true,
+   "detail": "radius 79.904 mm (true 80), normal off by 0.06 deg, rms 0.46 mm"
+  }
+ ]
+}

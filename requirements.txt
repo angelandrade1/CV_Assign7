@@ -1,0 +1,4 @@
+numpy>=1.24
+opencv-python>=4.8   # needs SIFT (in the main package since 4.4)
+scipy>=1.10
+matplotlib>=3.7

@@ -1,0 +1,216 @@
+{
+ "_about": "Module 7 stereo pairs, all taken with an iPhone 17 Pro (main 1x camera, Photo mode, 4:3, 2576 x 1932), handheld on a gimbal at floor level. Left photo first, then the phone moved about 15 cm to the right (tape marks on the floor). The 9 x 6 checkerboard (25 mm squares) stood on the floor about 1.1 m away in every pair. 'tape_Z_mm' is the tape distance along the floor from the left camera spot to the bottom of the object's front face. 'truth' is the tape measurement of the object (front face as seen). 'annotation' holds rough points marked by eye on the LEFT photo (pixels); the code refines them, see stereo_measure.py. An entry with 'calibration_only': true is a photo pair used only for the camera calibration (the board seen in both photos); nothing is measured in it.",
+ "pairs": [
+  {
+   "id": "clarinet",
+   "label": "Clarinet case",
+   "left": "IMG_0500.jpg",
+   "right": "IMG_0501.jpg",
+   "shape": "rectangle",
+   "truth": {
+    "width_mm": 350,
+    "height_mm": 200
+   },
+   "tape_Z_mm": 1300,
+   "board_tape_mm": 1100,
+   "note": "Soft padded case lying on its side; rounded corners. Same case as Module 2 (recorded there as 200 x 350 standing up).",
+   "annotation": {
+    "corners": [
+     [
+      1015,
+      1478
+     ],
+     [
+      1497,
+      1478
+     ],
+     [
+      1497,
+      1762
+     ],
+     [
+      1015,
+      1762
+     ]
+    ],
+    "order": "rectangles: top-left, top-right, bottom-right, bottom-left; triangle: apex, bottom-right, bottom-left; circle: points on the rim"
+   }
+  },
+  {
+   "id": "board_only",
+   "left": "IMG_0498.jpg",
+   "right": "IMG_0499.jpg",
+   "calibration_only": true,
+   "note": "Used only for the camera calibration: the board in both photos adds two views to Zhang's method and one held-out group to the cross-validation."
+  },
+  {
+   "id": "alto",
+   "label": "Alto saxophone case",
+   "left": "IMG_0502.jpg",
+   "right": "IMG_0503.jpg",
+   "shape": "rectangle",
+   "truth": {
+    "width_mm": 260,
+    "height_mm": 610
+   },
+   "tape_Z_mm": 2000,
+   "board_tape_mm": 1100,
+   "note": "Standing upright. Same case as Module 2 (260 x 610).",
+   "annotation": {
+    "corners": [
+     [
+      1192,
+      942
+     ],
+     [
+      1405,
+      942
+     ],
+     [
+      1405,
+      1488
+     ],
+     [
+      1192,
+      1488
+     ]
+    ],
+    "order": "rectangles: top-left, top-right, bottom-right, bottom-left; triangle: apex, bottom-right, bottom-left; circle: points on the rim"
+   }
+  },
+  {
+   "id": "tenor",
+   "label": "Tenor saxophone case",
+   "left": "IMG_0504.jpg",
+   "right": "IMG_0505.jpg",
+   "shape": "rectangle",
+   "truth": {
+    "width_mm": 320,
+    "height_mm": 850
+   },
+   "tape_Z_mm": 3000,
+   "board_tape_mm": 1100,
+   "door_tape_mm": 3330,
+   "note": "Standing, leaning back against the end door: its bottom is 3.00 m away and the door 3.33 m. The face is therefore tilted, which the single-depth Module 2 method cannot represent. Same case as Module 2 (320 x 850).",
+   "annotation": {
+    "corners": [
+     [
+      1208,
+      822
+     ],
+     [
+      1401,
+      822
+     ],
+     [
+      1401,
+      1316
+     ],
+     [
+      1208,
+      1316
+     ]
+    ],
+    "order": "rectangles: top-left, top-right, bottom-right, bottom-left; triangle: apex, bottom-right, bottom-left; circle: points on the rim"
+   }
+  },
+  {
+   "id": "cylinder",
+   "label": "Coffee can (round end)",
+   "left": "IMG_0506.jpg",
+   "right": "IMG_0507.jpg",
+   "shape": "circle",
+   "truth": {
+    "diameter_mm": 160
+   },
+   "tape_Z_mm": 1500,
+   "board_tape_mm": 1100,
+   "note": "Lying on its side, the round black lid facing the camera. Diameter measured twice at right angles (160 mm both).",
+   "annotation": {
+    "rim": [
+     [
+      1450,
+      1573
+     ],
+     [
+      1423,
+      1642
+     ],
+     [
+      1357,
+      1671
+     ],
+     [
+      1291,
+      1642
+     ],
+     [
+      1264,
+      1573
+     ],
+     [
+      1291,
+      1504
+     ],
+     [
+      1357,
+      1475
+     ],
+     [
+      1423,
+      1504
+     ]
+    ],
+    "order": "rectangles: top-left, top-right, bottom-right, bottom-left; triangle: apex, bottom-right, bottom-left; circle: points on the rim"
+   }
+  },
+  {
+   "id": "triangle",
+   "label": "Cardboard triangle",
+   "left": "IMG_0508.jpg",
+   "right": "IMG_0509.jpg",
+   "shape": "polygon",
+   "truth": {
+    "edges_mm": [
+     180,
+     215,
+     215
+    ],
+    "edge_names": [
+     "base",
+     "right side",
+     "left side"
+    ]
+   },
+   "tape_Z_mm": 1500,
+   "board_tape_mm": 1100,
+   "note": "Cut from a box, outlined in black marker, standing upright. Isosceles: base 18 cm, sides 21.5 cm.",
+   "annotation": {
+    "corners": [
+     [
+      1298,
+      1432
+     ],
+     [
+      1397,
+      1678
+     ],
+     [
+      1185,
+      1678
+     ]
+    ],
+    "edge_order": [
+     1,
+     0,
+     2
+    ],
+    "bottom_corners": [
+     1,
+     2
+    ],
+    "order": "rectangles: top-left, top-right, bottom-right, bottom-left; triangle: apex, bottom-right, bottom-left; circle: points on the rim"
+   }
+  }
+ ]
+}

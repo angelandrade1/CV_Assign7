@@ -1,0 +1,110 @@
+{
+ "_about": "Every source used in Module 7. 'url' opens the work (an open copy or the publisher's page); 'doi' is the permanent identifier where one exists. 'used_for' says where it is used. The web page and the report both read this file.",
+ "refs": [
+  {
+   "key": "nayar_uncal",
+   "cite": "S. K. Nayar, \"Uncalibrated Stereo,\" Monograph FPCV-4-2, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+   "url": "https://cave.cs.columbia.edu/Statics/monographs/Uncalibrated%20Stereo%20FPCV-4-2.pdf",
+   "doi": null,
+   "used_for": "Problem 2: the procedure and its notation (x_l = R x_r + t, E = [t]x R, F = K_l^-T E K_r^-1, 8-point estimate of F with ||f|| = 1, E = K_l^T F K_r, least-squares triangulation, scale ambiguity); depth from disparity (review); correspondence by template matching along the epipolar line."
+  },
+  {
+   "key": "nayar_calib",
+   "cite": "S. K. Nayar, \"Camera Calibration,\" Monograph FPCV-4-1, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+   "url": "https://cave.cs.columbia.edu/Statics/monographs/Camera%20Calibration%20FPCV-4-1.pdf",
+   "doi": null,
+   "used_for": "Intrinsic and extrinsic parameters, the projection model, simple (calibrated) stereo."
+  },
+  {
+   "key": "nayar_sfm",
+   "cite": "S. K. Nayar, \"Structure from Motion,\" Monograph FPCV-4-4, First Principles of Computer Vision, Columbia University, New York, Apr. 2025.",
+   "url": "https://cave.cs.columbia.edu/Statics/monographs/Structure%20from%20Motion%20FPCV-4-4.pdf",
+   "doi": null,
+   "used_for": "Problem 3: recovering camera motion and scene structure from a moving camera."
+  },
+  {
+   "key": "fpcv_videos",
+   "cite": "S. K. Nayar, First Principles of Computer Vision (video lectures), YouTube playlists, Columbia University.",
+   "url": "https://www.youtube.com/@firstprinciplesofcomputerv3258/playlists",
+   "doi": null,
+   "used_for": "Course reference named in the assignment: the Camera Calibration, Uncalibrated Stereo and Structure from Motion lectures (Reconstruction II)."
+  },
+  {
+   "key": "zhang2000",
+   "cite": "Z. Zhang, \"A flexible new technique for camera calibration,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 22, no. 11, pp. 1330-1334, 2000.",
+   "url": "https://www.microsoft.com/en-us/research/?p=145334",
+   "doi": "10.1109/34.888718",
+   "used_for": "Intrinsics from views of a planar checkerboard (calibrate_stereo.py, cv2.calibrateCamera)."
+  },
+  {
+   "key": "longuet1981",
+   "cite": "H. C. Longuet-Higgins, \"A computer algorithm for reconstructing a scene from two projections,\" Nature, vol. 293, pp. 133-135, 1981.",
+   "url": "https://doi.org/10.1038/293133a0",
+   "doi": "10.1038/293133a0",
+   "used_for": "The essential matrix and the eight-point algorithm (Problem 2)."
+  },
+  {
+   "key": "hz2004",
+   "cite": "R. Hartley and A. Zisserman, Multiple View Geometry in Computer Vision, 2nd ed. Cambridge University Press, 2004.",
+   "url": "https://www.cambridge.org/core/books/multiple-view-geometry-in-computer-vision/0B6F289C78B2B23F596CAA76D3D43F7A",
+   "doi": "10.1017/CBO9780511811685",
+   "used_for": "Decomposition of E into four (R, t) candidates and the in-front (cheirality) test (sec. 9.6); triangulation (ch. 12); rectification; bundle adjustment."
+  },
+  {
+   "key": "opencv_stereo",
+   "cite": "OpenCV 5.0 documentation, \"Stereo Correspondence\" and \"Camera Calibration and 3D Reconstruction\" (stereoCalibrate, stereoRectify, initUndistortRectifyMap, triangulatePoints, findFundamentalMat).",
+   "url": "https://docs.opencv.org/5.0/main_modules/stereo.html",
+   "doi": null,
+   "used_for": "The library calls used for calibration, rectification and checks (OpenCV 5.0.0)."
+  },
+  {
+   "key": "duda2018",
+   "cite": "A. Duda and U. Frese, \"Accurate detection and localization of checkerboard corners for calibration,\" Proc. 29th British Machine Vision Conference (BMVC), 2018.",
+   "url": "http://bmvc2018.org/contents/papers/0508.pdf",
+   "doi": null,
+   "used_for": "The sector-based checkerboard detector (cv2.findChessboardCornersSB)."
+  },
+  {
+   "key": "terzakis2020",
+   "cite": "G. Terzakis and M. Lourakis, \"A consistently fast and globally optimal solution to the perspective-n-point problem,\" Proc. European Conf. Computer Vision (ECCV), LNCS 12346, pp. 478-494, 2020.",
+   "url": "https://doi.org/10.1007/978-3-030-58452-8_28",
+   "doi": "10.1007/978-3-030-58452-8_28",
+   "used_for": "SQPnP: the board's pose in one photo (checks and the cross-validation of the lens model)."
+  },
+  {
+   "key": "fitzgibbon1999",
+   "cite": "A. Fitzgibbon, M. Pilu and R. B. Fisher, \"Direct least square fitting of ellipses,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 21, no. 5, pp. 476-480, 1999.",
+   "url": "https://doi.org/10.1109/34.765658",
+   "doi": "10.1109/34.765658",
+   "used_for": "Ellipse fitting to the rim edge points (cv2.fitEllipse) before the 3-D circle fit."
+  },
+  {
+   "key": "lowe2004",
+   "cite": "D. G. Lowe, \"Distinctive image features from scale-invariant keypoints,\" Int. J. Computer Vision, vol. 60, no. 2, pp. 91-110, 2004.",
+   "url": "https://doi.org/10.1023/B:VISI.0000029664.99615.94",
+   "doi": "10.1023/B:VISI.0000029664.99615.94",
+   "used_for": "SIFT matches for the independent extrinsics check and the room reconstruction."
+  },
+  {
+   "key": "fischler1981",
+   "cite": "M. A. Fischler and R. C. Bolles, \"Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography,\" Communications of the ACM, vol. 24, no. 6, pp. 381-395, 1981.",
+   "url": "https://doi.org/10.1145/358669.358692",
+   "doi": "10.1145/358669.358692",
+   "used_for": "RANSAC for F and E from many matches, and for plane fitting in the room."
+  },
+  {
+   "key": "nister2004",
+   "cite": "D. Nister, \"An efficient solution to the five-point relative pose problem,\" IEEE Trans. Pattern Analysis and Machine Intelligence, vol. 26, no. 6, pp. 756-770, 2004.",
+   "url": "https://doi.org/10.1109/TPAMI.2004.17",
+   "doi": "10.1109/TPAMI.2004.17",
+   "used_for": "Relative pose between video frames (cv2.findEssentialMat) in the room reconstruction."
+  },
+  {
+   "key": "triggs2000",
+   "cite": "B. Triggs, P. McLauchlan, R. Hartley and A. Fitzgibbon, \"Bundle adjustment - a modern synthesis,\" Vision Algorithms: Theory and Practice, LNCS 1883, pp. 298-372, 2000.",
+   "url": "https://doi.org/10.1007/3-540-44480-7_21",
+   "doi": "10.1007/3-540-44480-7_21",
+   "used_for": "Bundle adjustment of cameras and points in the room reconstruction."
+  }
+ ]
+}
